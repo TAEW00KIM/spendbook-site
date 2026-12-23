@@ -15,13 +15,29 @@
   ul { padding-left: 20px; }
   li { margin: 4px 0; }
   a { color: inherit; text-decoration: underline; }
+  .notice { margin: 20px 0; padding: 12px 0; border-top: 2px solid var(--fg); border-bottom: 1px solid var(--line); }
+  .notice p { margin: 4px 0; }
+  .tw { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 8px 8px 0; border-top: 1px solid var(--line); }
 </style>
 </head>
 <body>
 <main>
 <h1>Spendbook: 가계부 개인정보 처리방침</h1>
-<!-- 시행일은 심사 제출 전에 확인한다(이 값과 앱 내용이 어긋나면 고친다) -->
-<p class="sub">시행일: 2026년 10월 14일</p>
+<p class="sub">시행일: 2027년 1월 25일 | <a href="https://kimtaewoo.dev/spendbook-site/privacy/20261014/">이전 방침(2026년 10월 14일부터 2027년 1월 24일까지)</a></p>
+
+<div class="notice">
+<p><b>2027년 1월 25일부터 바뀝니다</b> (2026년 12월 23일에 알림)</p>
+<p>서버가 고장 나도 기록을 되살릴 수 있도록, 암호화한 백업 사본을 Google Drive에도 보관합니다. 2027년 1월 24일까지는 <a href="https://kimtaewoo.dev/spendbook-site/privacy/20261014/">2026년 10월 14일 시행 방침</a>이 적용되고, 그 전에는 Google Drive로 보내지 않습니다.</p>
+<div class="tw"><table>
+  <tr><th>항목</th><th>지금</th><th>1월 25일부터</th></tr>
+  <tr><td>백업을 두는 곳</td><td>운영자가 대한민국에서 관리하는 개인 서버</td><td>운영자의 서버와 Google Drive(암호화해 보관, 국외)</td></tr>
+  <tr><td>백업을 지우는 때</td><td>30일 뒤</td><td>서버는 30일 뒤, Google Drive는 만든 날부터 35일 안</td></tr>
+  <tr><td>계정을 삭제한 뒤</td><td>백업에서 최대 30일 안에 사라짐</td><td>서버의 백업에서 최대 30일, Google Drive에서 최대 35일 안에 사라짐</td></tr>
+  <tr><td>정보를 맡는 곳</td><td>Google Drive 없음</td><td>Google LLC 추가(5-1)</td></tr>
+</table></div>
+</div>
 
 <p>Spendbook: 가계부(이하 “앱”)는 개인 개발자가 만들고 운영하는 가계부 앱입니다. 이 방침은 앱과 앱이 쓰는 서버가 어떤 정보를 왜, 얼마나 처리하는지 설명합니다.</p>
 <p><b>로그인 없이 쓰는 경우(손님 모드)</b>: 계좌, 거래, 예산, 반복 거래, 나눔(함께 낸 돈), 카테고리, 가맹점 규칙, 설정, 첨부한 사진은 이용자의 기기 안에만 저장되고 앱 서버로 보내지 않습니다. 앱을 지우거나 설정의 <b>기기 데이터 지우기</b>를 누르면 함께 지워집니다. 아래 1~6의 서버 저장은 Apple로 로그인한 경우에만 해당합니다. 손님이 나중에 로그인하면 그때까지 기기에 만든 기록이, 서버에 거래가 없는 새 계정일 때에 한해 계정으로 올라갑니다.</p>
@@ -66,8 +82,20 @@
   <li>정보는 운영자가 대한민국에서 직접 관리하는 개인 서버에 저장됩니다. 이용자마다 별도의 데이터베이스 파일에 저장되어 다른 이용자의 정보와 섞이지 않습니다.</li>
   <li>앱과 서버 사이의 통신은 HTTPS로 암호화됩니다. 서버는 Cloudflare 터널을 거쳐 연결을 받으므로, 통신은 Cloudflare 망을 지나갑니다(6).</li>
   <li>계정을 삭제할 때까지 보관합니다. 용량은 이용자당 50MB로 제한됩니다.</li>
-  <li>서버 장애에 대비해 매일 백업 사본을 만들고, 백업 사본은 30일 뒤 자동으로 지웁니다.</li>
+  <li>서버 장애에 대비해 매일 백업 사본을 만들고, 서버의 백업 사본은 30일 뒤 자동으로 지웁니다. 2027년 1월 25일부터는 암호화한 사본을 Google Drive에도 보관합니다(5-1).</li>
   <li>서버 프로그램은 접속 기록을 남기지 않습니다. 접속 IP는 로그인 시도와 요청 횟수를 제한하려고 서버 메모리에서만 잠시 쓰고 저장하지 않습니다.</li>
+</ul>
+
+<h2>5-1. 백업의 Google Drive 보관(국외 이전)</h2>
+<p>2027년 1월 25일부터, 매일 만드는 백업 사본을 암호화해 Google Drive에도 보관합니다. 운영자의 서버가 고장 나거나 없어져도 이용자의 기록을 되살리기 위해서입니다. 근거는 개인정보 보호법 제28조의8 제1항 제3호(계약 이행을 위한 국외 처리위탁과 보관)입니다.</p>
+<ul>
+  <li><b>맡는 곳과 하는 일</b>: Google LLC(googlekrsupport@google.com). 암호화한 백업 사본을 Google Drive에 보관합니다.</li>
+  <li><b>보내는 정보</b>: 백업 사본에 들어 있는 정보, 곧 서버에 저장하는 정보(1)입니다. 첨부한 사진과 음성은 서버에 없으므로 들어가지 않습니다. 손님 모드로 쓰는 경우에는 보내는 정보가 없습니다.</li>
+  <li><b>보관하는 나라</b>: Google이 데이터 센터를 운영하는 나라입니다. 2026년 12월 기준 미국, 칠레, 영국, 아일랜드, 네덜란드, 벨기에, 덴마크, 핀란드, 독일, 노르웨이, 대만, 일본, 싱가포르, 말레이시아이며, 최신 목록은 <a href="https://datacenters.google/locations/">datacenters.google/locations</a>에 있습니다.</li>
+  <li><b>보내는 때와 방법</b>: 로그인해 쓰는 동안 매일 새벽에 인터넷(HTTPS)으로 보냅니다.</li>
+  <li><b>암호화</b>: 서버에서 내용과 파일 이름을 먼저 암호화한 뒤 보냅니다. 암호를 푸는 열쇠는 운영자만 가지고 있고 Google에 주지 않으므로, Google은 내용을 읽을 수 없습니다.</li>
+  <li><b>보관 기간</b>: 서버에서 오래된 백업 사본을 지우면 Google Drive의 사본도 이어서 지우며, 휴지통에도 남기지 않습니다. 늦어도 만든 날부터 35일 안에 지웁니다. 서버가 멈춰 그때 지우지 못하면 다시 켜지는 대로 지웁니다.</li>
+  <li><b>원하지 않을 때</b>: 로그인하지 않고 손님 모드로 쓰거나, 앱의 <b>설정 → 계정 → 계정 삭제</b>로 거부할 수 있습니다. 거부하면 여러 기기 사이의 동기화, 카드 이용내역 가져오기, 에이전트 연결을 쓸 수 없고, 손님 모드에서 기기 안에서 쓰는 기능은 그대로 쓸 수 있습니다. 2027년 1월 24일까지 계정을 삭제하면 Google Drive로 보내지 않습니다.</li>
 </ul>
 
 <h2>6. 제3자 제공과 외부 서비스</h2>
@@ -75,18 +103,19 @@
 <ul>
   <li><b>Apple로 로그인</b>: 본인 확인. 이름과 이메일은 요청하지 않습니다.</li>
   <li><b>Cloudflare</b>: 앱과 서버 사이의 통신이 Cloudflare의 터널을 지나가며, Cloudflare는 전달 과정에서 접속 정보(IP 등)를 자체 방침에 따라 처리할 수 있습니다.</li>
+  <li><b>Google Drive</b>: 2027년 1월 25일부터 암호화한 백업 사본을 보관합니다(5-1).</li>
   <li><b>이용자가 연결한 에이전트와 AI 서비스</b>: 위 4와 같이 이용자가 연결을 만든 경우에만, 이용자가 고른 범위 안에서 정보가 전달됩니다.</li>
 </ul>
 
 <h2>7. 계정 삭제(파기)와 이용자의 권리</h2>
-<p>앱의 <b>설정 → 계정 → 계정 삭제</b>에서 언제든 계정을 지울 수 있습니다. 지우면 서버에 있는 이용자의 데이터베이스(모든 기록, 에이전트 토큰, 연결)와 Apple 로그인 연결이 즉시 삭제되고, 기기에 있던 기록과 사진도 지워집니다. 백업 사본에 남은 정보는 최대 30일 안에 함께 지워집니다. 삭제한 계정은 되살릴 수 없습니다.</p>
+<p>앱의 <b>설정 → 계정 → 계정 삭제</b>에서 언제든 계정을 지울 수 있습니다. 지우면 서버에 있는 이용자의 데이터베이스(모든 기록, 에이전트 토큰, 연결)와 Apple 로그인 연결이 즉시 삭제되고, 기기에 있던 기록과 사진도 지워집니다. 서버의 백업 사본에 남은 정보는 최대 30일 안에, Google Drive의 백업 사본에 남은 정보는 최대 35일 안에 지워집니다(5-1). 삭제한 계정은 되살릴 수 없습니다.</p>
 <p>손님 모드의 기록은 앱을 삭제하거나 <b>설정 → 계정 → 기기 데이터 지우기</b>를 누르면 지워집니다. 이용자는 앱에서 자신의 정보를 언제든 보고, 고치고, 지울 수 있습니다. 그 밖의 열람, 정정, 삭제, 처리정지 요청은 아래 문의처로 보내 주시면 지체 없이 처리합니다.</p>
 
 <h2>8. 안전성 확보 조치</h2>
 <ul>
   <li>모든 통신을 HTTPS로 암호화합니다.</li>
   <li>로그인 정보(토큰)는 기기의 키체인에 저장하고, 서버는 토큰의 해시만 저장하며 로그인한 이용자 본인의 데이터베이스만 열어 줍니다.</li>
-  <li>서버와 백업에는 운영자만 접근할 수 있습니다.</li>
+  <li>서버와 백업에는 운영자만 접근할 수 있습니다. Google Drive에 두는 백업은 서버에서 암호화한 뒤 보내고, 암호를 푸는 열쇠는 운영자만 가지고 있습니다.</li>
   <li>앱 잠금(Face ID 또는 기기 암호)을 켜 둘 수 있습니다.</li>
 </ul>
 
@@ -97,15 +126,15 @@
 <p>개인정보 보호책임자: 김태우(운영자)<br>전화: 010-2264-8365<br>이메일: <a href="mailto:twkk0819@gmail.com">twkk0819@gmail.com</a></p>
 
 <h2>11. 방침의 변경</h2>
-<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다. 이전 방침은 이 페이지 맨 위의 링크에서 볼 수 있습니다.</p>
 
 <h2 lang="en">Privacy Policy (English summary)</h2>
 <div lang="en">
 <p>Spendbook (가계부) is a personal budgeting app run by an individual developer. You can use it without an account (guest mode): then your accounts, transactions, budgets, recurring items, shared-expense records, settings and attached photos stay on your device and nothing is sent to our server.</p>
 <p>If you sign in with Apple, we store on a server operated by the developer in South Korea: the user identifier Apple provides (no name or email is requested or stored), and the budgeting records you enter or import (accounts, transactions with merchant and memo, budgets, recurring items, split-expense records, settings, an undo history). Transactions created from a payment notification keep the notification text (up to 500 characters), and transactions created from a sentence you type or speak keep that sentence. Card statement spreadsheets (.xlsx) you choose to import are uploaded to the server, read in memory and not stored; only the transactions you confirm are saved.</p>
 <p>Attached photos stay on your device and are never uploaded. Text in photos is read on your device (Apple Vision). Voice input is converted to text on your device only and audio is not stored or sent. Turning sentences into transactions uses Apple's on-device model and built-in rules; no text is sent to an external AI service.</p>
-<p>If you create an agent token or approve a connection from Claude or ChatGPT in Settings, the AI agent you choose can read (and, at the level you pick, record or change) your records through it: three levels (read only, record, full). That data is then handled by that agent and its AI service. Tokens are stored only as hashes and can be revoked at any time. Traffic reaches the server through a Cloudflare tunnel over HTTPS. We do not track you, show ads, or sell or share your data. The server keeps no access log; IP addresses are used only in memory to rate-limit requests. Daily backups are deleted after 30 days.</p>
-<p>You can delete your account at any time in <b>Settings → Account → 계정 삭제 (Delete Account)</b>. This immediately deletes your data and Apple sign-in link from the server; backups are removed within 30 days. Guest data is deleted by removing the app or using 기기 데이터 지우기 (Erase device data). The app is not directed to children under 14. Contact: <a href="mailto:twkk0819@gmail.com">twkk0819@gmail.com</a></p>
+<p>If you create an agent token or approve a connection from Claude or ChatGPT in Settings, the AI agent you choose can read (and, at the level you pick, record or change) your records through it: three levels (read only, record, full). That data is then handled by that agent and its AI service. Tokens are stored only as hashes and can be revoked at any time. Traffic reaches the server through a Cloudflare tunnel over HTTPS. We do not track you, show ads, or sell or share your data. The server keeps no access log; IP addresses are used only in memory to rate-limit requests. Daily backups on our server are deleted after 30 days. <b>From January 25, 2027</b>, a copy of each daily backup is also kept on Google Drive (Google LLC, stored in the countries where Google runs data centers), so that records can be restored if our server is lost. Backups are encrypted on our server before they are sent, and only the developer holds the key, so Google cannot read them. Copies on Google Drive are deleted within 35 days of being made. If you do not want this, use the app without signing in, or delete your account; nothing is sent for accounts deleted by January 24, 2027.</p>
+<p>You can delete your account at any time in <b>Settings → Account → 계정 삭제 (Delete Account)</b>. This immediately deletes your data and Apple sign-in link from the server; backups on our server are removed within 30 days, and the encrypted copies on Google Drive within 35 days. Guest data is deleted by removing the app or using 기기 데이터 지우기 (Erase device data). The app is not directed to children under 14. Contact: <a href="mailto:twkk0819@gmail.com">twkk0819@gmail.com</a></p>
 </div>
 </main>
 </body>
